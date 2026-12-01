@@ -47,7 +47,7 @@ export const SIZES: { id: SizeId; label: string; multiplier: number }[] = [
 ];
 
 export const COLORNAME: Record<Colorway, string> = {
-  green: "Dusty Green",
+  green: "Butter Yellow",
   blue: "Dusty Blue",
   grey: "Dusty Grey",
   black: "Matte Black",

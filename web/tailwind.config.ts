@@ -17,7 +17,7 @@ const config: Config = {
           deep: "#5C6051", // deep-neutral
         },
         dust: {
-          green: "#AEB39D",
+          green: "#E2CE96",
           blue: "#93A6B8",
           grey: "#C2C4C7",
         },

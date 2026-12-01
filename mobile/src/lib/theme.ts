@@ -8,7 +8,7 @@ export const C = {
   muted: "#8A8C82",
   line: "rgba(34,36,29,0.10)",
   white: "#FFFFFF",
-  dustGreen: "#AEB39D",
+  dustGreen: "#E2CE96",
   dustBlue: "#93A6B8",
   dustGrey: "#C2C4C7",
 };

@@ -27,7 +27,7 @@ export const DICT = {
       steps: [
         { k: "The Tube", t: "A cylindrical carrier with a rope handle", d: "Each scent arrives inside a matte tube with a black rope handle." },
         { k: "The Bottle", t: "Matte bottle, gloss-black cap", d: "Soft-touch, debossed with the PULSE mark — it lifts from the tube." },
-        { k: "The Collection", t: "Three colorways", d: "Dusty Green · Dusty Blue · Dusty Grey — pick your pulse." },
+        { k: "The Collection", t: "Three colorways", d: "Butter Yellow · Dusty Blue · Dusty Grey — pick your pulse." },
       ],
       cta: "Add to Cart",
     },
@@ -46,7 +46,7 @@ export const DICT = {
       body: "Matte soft-touch bottles debossed with the PULSE mark, capped in gloss black. Each ships inside a cylindrical tube carrier with a black rope handle.",
       specs: [["Finish", "Matte soft-touch"], ["Mark", "Debossed PULSE"], ["Cap", "Gloss black"], ["Carrier", "Tube · rope handle"]],
     },
-    colorway: { eyebrow: "New Colorway", title: "Concrete Calm", sub: "Matte concrete texture · Soft light", names: ["Dusty Green", "Dusty Blue", "Dusty Grey"] },
+    colorway: { eyebrow: "New Colorway", title: "Concrete Calm", sub: "Matte concrete texture · Soft light", names: ["Butter Yellow", "Dusty Blue", "Dusty Grey"] },
     footer: {
       explore: "Explore", follow: "Follow",
       ship: "PULSE ships across the GCC.\nFollow the drop on Instagram & Snapchat.",

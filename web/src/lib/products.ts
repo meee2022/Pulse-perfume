@@ -133,7 +133,7 @@ export const CONTENT = {
   colorwaysTitle: "New Colorway",
   colorwaysSub: "Matte concrete texture · Soft light",
   colorways: [
-    { name: "Dusty Green", hex: "#AEB39D" },
+    { name: "Butter Yellow", hex: "#E2CE96" },
     { name: "Dusty Blue", hex: "#93A6B8" },
     { name: "Dusty Grey", hex: "#C2C4C7" },
   ],

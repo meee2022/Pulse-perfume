@@ -17,7 +17,7 @@ const ENV: Record<string, string> = {
   black: "/images/env-intense.jpg",
 };
 const ACCENT: Record<string, string> = { green: "#B8BCA6", blue: "#A9BBD0", grey: "#D2D4D7", black: "#8FD3E0" };
-const COLORNAME: Record<string, string> = { green: "Dusty Green", blue: "Dusty Blue", grey: "Dusty Grey", black: "Matte Black" };
+const COLORNAME: Record<string, string> = { green: "Butter Yellow", blue: "Dusty Blue", grey: "Dusty Grey", black: "Matte Black" };
 // cinematic 3ML tester campaign shot per colorway (vial in a premium scene, name engraved on the label)
 const TESTER: Record<string, string> = {
   green: "/images/tester-scene-green.jpg",
